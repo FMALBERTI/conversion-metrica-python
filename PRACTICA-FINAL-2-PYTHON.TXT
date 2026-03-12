@@ -1,0 +1,32 @@
+-------------------------------------------------   
+Problematica:
+La compania estadounidense esta realizando un nuevo diseno de muebles pero muchas piezas no encajaron
+ correctamente debido que los planos estan en cms y las maquinarias americanas en pulgadas
+
+
+-------------------------------------------------   
+Algoritmo:
+
+1. solicitar al usuario la medida de la pieza del mueble en cm 
+2. convertir las medidas de cms a pulgadas 
+3. mostrar las medidas convertidas en pulgadas al usuario
+
+
+
+-------------------------------------------------  
+Pseudocodigo:
+
+Inicio
+    #Paso 1 : solicitar al usuario las medidas de las piezas del mueble en cms
+    Mostar mensaje : "por favor , ingresar las medidas de las piezas del mueble en cms:  "
+
+    #Paso 2: convertir las medidas de cm a pulgadas
+    Convertir medida_en_pulgadas = medida_en_cms / 2.54
+
+    #Paso 3: mostrar las medidas convertidas en pulgadas al usuario
+    Mostrar mensaje: " las medidas en pulgadas de la pieza ingresada son" , medida_en_pulgadas
+ 
+ Fin
+
+
+
